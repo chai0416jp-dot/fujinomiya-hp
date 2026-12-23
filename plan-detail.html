@@ -37,6 +37,9 @@
   };
 </script>
 <style>
+  /* 改行バランス：見出しは文節単位で均等に折り返し、本文は最終行に1〜2文字だけ残る「泣き別れ」を防ぐ */
+  h1, h2, h3, h4 { text-wrap: balance; word-break: auto-phrase; }
+  p, li, dd, dt, blockquote, figcaption, label { text-wrap: pretty; }
   body { -webkit-font-smoothing: antialiased; }
   .kicker { letter-spacing: 0.35em; }
   .u-underline::after {
@@ -190,11 +193,11 @@
           </ul>
 
           <p class="mt-7 text-[11px] font-bold kicker text-gold">カリキュラム詳細</p>
-          <p class="mt-3 text-[13px] text-slate-400">※単品教材「セールスロードマップ」と同じ3ステップを、代表自身が動画で解説します。</p>
+          <p class="mt-3 text-[13px] text-slate-400">※単品教材「セールスロードマップ」と同じ3ステップを、代表自身が動画で<span class="inline-block">解説します。</span></p>
           <ol class="mt-3 space-y-2 text-[14px] text-slate-200 list-decimal pl-5 marker:text-slate-500">
-            <li>第1章：商談前｜見込み客の見極めと商談準備（新規開拓を前提にした判断基準）</li>
-            <li>第2章：商談中、フォロー中｜相手の本音を引き出す質問と、関係を切らないフォロー</li>
-            <li>第3章：提案・クロージング、商談後｜「検討します」で止めない一言と切り返し</li>
+            <li>第1章：商談前｜見込み客の見極めと商談準備（新規開拓を前提にした<span class="inline-block">判断基準）</span></li>
+            <li>第2章：商談中、フォロー中｜相手の本音を引き出す質問と、関係を切らない<span class="inline-block">フォロー</span></li>
+            <li>第3章：提案・クロージング、商談後｜「検討します」で止めない一言と<span class="inline-block">切り返し</span></li>
             <li>特典：トークスクリプトテンプレート／24時間質問チャット（1ヶ月）</li>
           </ol>
 
@@ -239,7 +242,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-white/[0.04] p-5 text-sm leading-relaxed text-slate-100"></div>
-            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。</p>
+            <p class="mt-2 text-xs text-slate-400"><span class="inline-block">※お申し込み内容の</span><span class="inline-block">確認メールをお送りします。</span><span class="inline-block">クレジットカード決済は専用の決済ページでお手続きいただきます。</span></p>
           </div>
         </article>
 
@@ -254,7 +257,7 @@
           <ul class="mt-3 space-y-2 text-[14px] text-slate-100">
             <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span>チーム／自分の成約率を、根性ではなく「仕組み」で底上げしたい方</li>
             <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span>紹介がなくても、新規開拓で数字を作れる営業に育てたい方</li>
-            <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span>保険・金融など無形商品を扱うチームで、トークのばらつきをなくしたい方</li>
+            <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span><span>保険・金融など無形商品を扱うチームで、トークのばらつきを<span class="inline-block">なくしたい方</span></span></li>
           </ul>
 
           <p class="mt-7 text-[11px] font-bold kicker text-gold">受講後に実現できる未来</p>
@@ -265,7 +268,7 @@
           </ul>
 
           <p class="mt-7 text-[11px] font-bold kicker text-gold">カリキュラム詳細</p>
-          <p class="mt-3 text-[13px] text-slate-400">※ライトプランの3ステップをさらに分解し、本来の6ステップで営業工程を学びます。</p>
+          <p class="mt-3 text-[13px] text-slate-400">※ライトプランの3ステップをさらに分解し、本来の6ステップで営業工程を<span class="inline-block">学びます。</span></p>
           <ol class="mt-3 space-y-2 text-[14px] text-slate-100 list-decimal pl-5 marker:text-slate-400">
             <li>ライトプランの全内容（3ステップ版）</li>
             <li>本来の6ステップに分解した営業工程の実践講座（月1回・全6回）：ロールプレイ・商談レビュー</li>
@@ -314,7 +317,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-white/[0.04] p-5 text-sm leading-relaxed text-slate-100"></div>
-            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。</p>
+            <p class="mt-2 text-xs text-slate-400"><span class="inline-block">※お申し込み内容の</span><span class="inline-block">確認メールをお送りします。</span><span class="inline-block">クレジットカード決済は専用の決済ページでお手続きいただきます。</span></p>
           </div>
         </article>
 
@@ -330,7 +333,7 @@
           <p class="mt-7 text-[11px] font-bold kicker text-gold">こんな方におすすめ</p>
           <ul class="mt-3 space-y-2 text-[14px] text-slate-200">
             <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span>経営／事業責任者として、新規開拓の成果を最短で形にしたい方</li>
-            <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span>自社の商材（無形商品を含む）に合わせて、営業の型を1対1で設計したい方</li>
+            <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span><span>自社の商材（無形商品を含む）に合わせて、営業の型を1対1で<span class="inline-block">設計したい方</span></span></li>
             <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">●</span>実際の商談に合わせて、成約まで伴走してほしい方</li>
           </ul>
 
@@ -338,13 +341,13 @@
           <ul class="mt-3 space-y-2 text-[14px] text-slate-200">
             <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">✓</span>未経験者でも迷わず動ける、自社専用の営業設計図が完成する</li>
             <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">✓</span>伴走支援を通じて「新規開拓での成約1件」を一緒に取り切る</li>
-            <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">✓</span>トレーナーとして社内に展開できる状態になる</li>
+            <li class="flex gap-2.5"><span class="text-gold-bright" aria-hidden="true">✓</span><span><span class="inline-block">トレーナーとして</span><span class="inline-block">社内に展開できる状態になる</span></span></li>
           </ul>
 
           <p class="mt-7 text-[11px] font-bold kicker text-gold">カリキュラム詳細</p>
           <ol class="mt-3 space-y-2 text-[14px] text-slate-200 list-decimal pl-5 marker:text-slate-500">
             <li>ミドルプランの全内容</li>
-            <li>マンツーマン対面指導（回数・期間は個別設計）</li>
+            <li>マンツーマン対面指導<span class="inline-block">（回数・期間は個別設計）</span></li>
             <li>成約1件までの完全伴走</li>
           </ol>
 
@@ -394,7 +397,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-white/[0.04] p-5 text-sm leading-relaxed text-slate-100"></div>
-            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。受講の開始は次回募集からです。</p>
+            <p class="mt-2 text-xs text-slate-400"><span class="inline-block">※お申し込み内容の</span><span class="inline-block">確認メールをお送りします。</span><span class="inline-block">クレジットカード決済は専用の決済ページでお手続きいただきます。</span>受講の開始は次回募集からです。</p>
           </div>
         </article>
       </div>

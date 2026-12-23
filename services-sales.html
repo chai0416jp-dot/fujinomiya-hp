@@ -37,6 +37,9 @@
   };
 </script>
 <style>
+  /* 改行バランス：見出しは文節単位で均等に折り返し、本文は最終行に1〜2文字だけ残る「泣き別れ」を防ぐ */
+  h1, h2, h3, h4 { text-wrap: balance; word-break: auto-phrase; }
+  p, li, dd, dt, blockquote, figcaption, label { text-wrap: pretty; }
   /* このページのテーマカラー（Sales = ゴールド） */
   :root { --brand: #c99a3f; --brand-bright: #f0b429; --accent: #eab308; } /* ロゴ星アイコン = 黄色 */
   body { -webkit-font-smoothing: antialiased; }
@@ -123,7 +126,7 @@
     <div class="mx-auto max-w-4xl px-5 lg:px-8 text-center">
       <img src="assets/brand_sales.png" alt="Sales Partners" class="mx-auto h-14 w-auto md:h-16" />
       <p class="mt-6 brand-text font-bold kicker text-xs">SALES&nbsp;PARTNERS</p>
-      <h1 class="mt-3 font-serif font-bold text-2xl md:text-3xl text-navy-900 brand-underline">セールストレーニング・マーケティングコンサルティング</h1>
+      <h1 class="mt-3 font-serif font-bold text-2xl md:text-3xl text-navy-900 brand-underline"><span class="inline-block">セールストレーニング・</span><span class="inline-block">マーケティング</span><span class="inline-block">コンサルティング</span></h1>
       <nav class="mt-6 text-xs text-slate-500" aria-label="パンくずリスト">
         <a href="index.html" class="hover:text-gold">ホーム</a><span class="mx-1.5">›</span>
         <a href="index.html#business" class="hover:text-gold">事業紹介</a><span class="mx-1.5">›</span>
@@ -196,13 +199,13 @@
         </div>
         <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
           <span class="mx-auto grid h-12 w-12 place-items-center"><img src="assets/logo-star-yellow.png" alt="" aria-hidden="true" class="h-12 w-12 object-contain" /></span>
-          <p class="mt-4 font-bold text-navy-900">縁故ゼロ・新規法人で開拓</p>
-          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">「人脈がないと無理」を、実績で覆す。</p>
+          <p class="mt-4 font-bold text-navy-900"><span class="inline-block">縁故ゼロ・</span><span class="inline-block">新規法人で開拓</span></p>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600"><span class="inline-block">「人脈がないと無理」を、</span><span class="inline-block">実績で覆す。</span></p>
         </div>
         <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
           <span class="mx-auto grid h-12 w-12 place-items-center"><img src="assets/logo-star-yellow.png" alt="" aria-hidden="true" class="h-12 w-12 object-contain" /></span>
-          <p class="mt-4 font-bold text-navy-900">他社チームでも成果を再現</p>
-          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">武勇伝ではなく、移植できる仕組み。</p>
+          <p class="mt-4 font-bold text-navy-900"><span class="inline-block">他社チームでも</span><span class="inline-block">成果を再現</span></p>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600"><span class="inline-block">武勇伝ではなく、</span><span class="inline-block">移植できる仕組み。</span></p>
         </div>
       </div>
     </div>
@@ -215,7 +218,7 @@
       <h2 class="mt-3 font-serif font-bold text-2xl md:text-3xl text-navy-900">こんな方の、力になれます</h2>
       <ul class="mt-7 space-y-3.5 text-[15px] text-slate-700">
         <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>はじめて営業を任され、何から始めればいいのか分からない方</li>
-        <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>我流で走ってきたが、成長が頭打ちになっている方</li>
+        <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="inline-block">我流で走ってきたが、</span><span class="inline-block">成長が頭打ちになっている方</span></span></li>
         <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>個人向けの営業に、法人開拓を掛け合わせて一段上を目指したい方</li>
         <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>チームの成果が人によってバラつき、「教え方」に悩んでいる管理職の方</li>
       </ul>
@@ -230,11 +233,11 @@
       <ul class="mt-7 space-y-4 text-[15px] leading-loose text-slate-700">
         <li class="rounded-xl border border-slate-200 bg-white p-5"><span class="font-bold text-navy-900">商談を6つの局面に分解した設計図</span>と、そのまま話せるトークスクリプト</li>
         <li class="rounded-xl border border-slate-200 bg-white p-5"><span class="font-bold text-navy-900">新規法人へのアプローチ手順</span>と、断り文句トップ5への切り返し</li>
-        <li class="rounded-xl border border-slate-200 bg-white p-5"><span class="font-bold text-navy-900">ロールプレイと商談レビュー</span>による実装支援、個別の伴走（プランにより異なります）</li>
+        <li class="rounded-xl border border-slate-200 bg-white p-5"><span class="font-bold text-navy-900">ロールプレイと商談レビュー</span>による実装支援、個別の伴走<span class="inline-block">（プランにより異なります）</span></li>
       </ul>
       <p class="mt-6 text-sm text-slate-600">
         学習プログラムとしての全体像は、<span class="font-bold text-navy-900">超実践型セールスプログラム</span>としてご用意しています。<br class="hidden sm:block" />
-        各プラン（ライト／ミドル／ハイ）の内容とお申し込みは、<a href="plan-detail.html" class="font-bold text-navy-900 underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">講座詳細ページ</a>をご覧ください。
+        各プラン（ライト／ミドル／ハイ）の内容とお申し込みは、<a href="plan-detail.html" class="font-bold text-navy-900 underline decoration-gold decoration-2 underline-offset-2 hover:text-gold whitespace-nowrap">講座詳細ページ</a>をご覧ください。
       </p>
     </div>
   </section>
@@ -275,7 +278,7 @@
           </p>
           <p class="mt-3 text-[15px] leading-loose text-slate-700">
             判断基準・実行手順・会話例・実践ワークを使い、次の行動を具体化します。<br class="hidden sm:block" />
-            営業未経験の方も、自己流の営業を整理したい方も、まずは目の前の商談から実践してください。
+            営業未経験の方も、自己流の営業を整理したい方も、まずは目の前の商談から<span class="inline-block">実践してください。</span>
           </p>
 
           <ol class="mt-7 space-y-4">
@@ -296,10 +299,10 @@
               </ul>
             </li>
             <li class="rounded-xl border border-slate-200 bg-paper p-5">
-              <p class="font-bold text-navy-900">STEP 3 ｜提案・クロージング、商談後</p>
+              <p class="font-bold text-navy-900">STEP 3 ｜<span class="inline-block">提案・クロージング、</span><span class="inline-block">商談後</span></p>
               <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-600">
                 <li>・「検討します」で止めないためのクロージングの一言</li>
-                <li>・断られた時に次へつなげる切り返し</li>
+                <li>・<span class="inline-block">断られた時に</span><span class="inline-block">次へつなげる切り返し</span></li>
                 <li>・契約後の紹介・継続につながる、商談後のひと手間</li>
               </ul>
             </li>
@@ -351,7 +354,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-paper p-5 text-sm leading-relaxed text-slate-800"></div>
-            <p class="mt-2 text-xs text-slate-500">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。</p>
+            <p class="mt-2 text-xs text-slate-500"><span class="inline-block">※お申し込み内容の</span><span class="inline-block">確認メールをお送りします。</span><span class="inline-block">クレジットカード決済は専用の決済ページでお手続きいただきます。</span></p>
             <p class="mt-2 text-xs text-slate-500">※本教材は営業活動の実践を支援するもので、成約や売上を保証するものではありません。</p>
           </div>
         </div>
@@ -392,11 +395,11 @@
               </li>
               <li class="flex items-start gap-3 text-[15px] text-slate-700">
                 <svg class="mt-0.5 h-5 w-5 shrink-0 text-[#06C755]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-                セールス3ステップ完全講義＆実践ワーク
+                <span>セールス3ステップ<span class="inline-block">完全講義＆実践ワーク</span></span>
               </li>
               <li class="flex items-start gap-3 text-[15px] text-slate-700">
                 <svg class="mt-0.5 h-5 w-5 shrink-0 text-[#06C755]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-                Chatwork／LINE による個別伴走サポート<span class="text-slate-400">（ミドルプラン）</span>
+                <span>Chatwork／LINE による<span class="inline-block">個別伴走サポート</span><span class="inline-block text-slate-400">（ミドルプラン）</span></span>
               </li>
             </ul>
           </div>
@@ -410,7 +413,7 @@
               講座の詳細を見る<span aria-hidden="true">→</span>
             </a>
             <p class="text-xs leading-relaxed text-slate-600">
-              先行してのご相談は<a href="index.html#contact" class="font-bold text-navy-900 underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">お問い合わせ</a>より承ります。
+              先行してのご相談は<span class="inline-block"><a href="index.html#contact" class="font-bold text-navy-900 underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">お問い合わせ</a>より承ります。</span>
             </p>
           </div>
         </div>

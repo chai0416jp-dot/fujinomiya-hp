@@ -35,6 +35,9 @@
   };
 </script>
 <style>
+  /* 改行バランス：見出しは文節単位で均等に折り返し、本文は最終行に1〜2文字だけ残る「泣き別れ」を防ぐ */
+  h1, h2, h3, h4 { text-wrap: balance; word-break: auto-phrase; }
+  p, li, dd, dt, blockquote, figcaption, label { text-wrap: pretty; }
   /* このページのテーマカラー（Risk = ネイビーブルー）／ロゴ星アイコン = 水色 */
   :root { --brand: #2563eb; --brand-bright: #60a5fa; --accent: #38bdf8; }
   body { -webkit-font-smoothing: antialiased; }
@@ -144,7 +147,7 @@
       <path d="M720 40 L980 150 V330 C980 470 870 560 720 600 C570 560 460 470 460 330 V150 Z" fill="none" stroke="#2563eb" stroke-opacity="0.22" stroke-width="1.6" stroke-linejoin="round"/>
     </svg>
     <div class="relative mx-auto max-w-3xl px-5 lg:px-8 text-center">
-      <p class="font-bold kicker text-xs" style="color:var(--brand)">その保険、"事業のため"になっていますか。</p>
+      <p class="font-bold kicker text-xs" style="color:var(--brand)"><span class="inline-block">その保険、</span><span class="inline-block">"事業のため"になっていますか。</span></p>
       <h2 class="mt-6 font-serif font-extrabold text-navy-900 leading-[1.4] text-[1.7rem] sm:text-3xl md:text-[2.4rem]">
         <span class="block">契約して終わり、</span>
         <span class="mt-3 block sm:mt-4">にはしません。</span>
@@ -183,17 +186,17 @@
         <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
           <span class="mx-auto grid h-12 w-12 place-items-center"><img src="assets/logo-star-sky.png" alt="" aria-hidden="true" class="h-12 w-12 object-contain" /></span>
           <p class="mt-4 font-bold text-navy-900">保険業界十数年</p>
-          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">現場を知る人間が、補償を設計します。</p>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600"><span class="inline-block">現場を知る人間が、</span><span class="inline-block">補償を設計します。</span></p>
         </div>
         <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
           <span class="mx-auto grid h-12 w-12 place-items-center"><img src="assets/logo-star-sky.png" alt="" aria-hidden="true" class="h-12 w-12 object-contain" /></span>
-          <p class="mt-4 font-bold text-navy-900">事故対応も事務も自社で完結</p>
-          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">"その時"に、丸投げしません。</p>
+          <p class="mt-4 font-bold text-navy-900"><span class="inline-block">事故対応も事務も</span><span class="inline-block">自社で完結</span></p>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600"><span class="inline-block">"その時"に、</span><span class="inline-block">丸投げしません。</span></p>
         </div>
         <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
           <span class="mx-auto grid h-12 w-12 place-items-center"><img src="assets/logo-star-sky.png" alt="" aria-hidden="true" class="h-12 w-12 object-contain" /></span>
-          <p class="mt-4 font-bold text-navy-900">法人・事業主のリスクに特化</p>
-          <p class="mt-1.5 text-sm leading-relaxed text-slate-600">個人契約とは、見るべき点が違います。</p>
+          <p class="mt-4 font-bold text-navy-900"><span class="inline-block">法人・事業主の</span><span class="inline-block">リスクに特化</span></p>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-600"><span class="inline-block">個人契約とは、</span><span class="inline-block">見るべき点が違います。</span></p>
         </div>
       </div>
     </div>
@@ -206,8 +209,8 @@
       <h2 class="mt-3 font-serif font-bold text-2xl md:text-3xl text-navy-900">心当たりがあれば、一度だけ見せてください</h2>
       <ul class="mt-7 space-y-3.5 text-[15px] text-slate-700">
         <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>付き合いで加入し、そのまま何年も中身を見直していない</li>
-        <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>事業のかたちは変わったのに、補償は昔のまま</li>
-        <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>近年増えた新しいリスクに、証券が追いついていない</li>
+        <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="inline-block">事業のかたちは変わったのに、</span><span class="inline-block">補償は昔のまま</span></span></li>
+        <li class="flex gap-3"><svg class="mt-0.5 h-5 w-5 shrink-0" style="color:var(--brand-bright)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="inline-block">近年増えた新しいリスクに、</span><span class="inline-block">証券が追いついていない</span></span></li>
       </ul>
       <p class="mt-6 text-sm text-slate-600">どれか一つでも当てはまるなら、次の更新を待たずに点検する価値があります。</p>
     </div>
@@ -221,7 +224,7 @@
       <p class="brand-text font-bold kicker text-xs">FOR&nbsp;THIS&nbsp;REGION</p>
       <h2 class="mt-3 font-serif font-bold text-2xl md:text-3xl text-navy-900">この土地で事業を営む、ということ</h2>
       <div class="mt-7 space-y-5 text-[15px] leading-loose text-slate-700">
-        <p>南海トラフ地震。富士山の噴火。私たちの足元は、いつ起きてもおかしくない規模の災害と、地続きです。</p>
+        <p><span class="inline-block">南海トラフ地震。</span><span class="inline-block">富士山の噴火。</span>私たちの足元は、いつ起きてもおかしくない規模の災害と、<span class="inline-block">地続きです。</span></p>
         <p>中小企業も、個人事業主も、「もしも」の翌日に、また商売を続けられるかどうか。従業員の暮らしも、取引先との約束も、そこにかかっています。<strong class="text-navy-900">その一日を守る</strong>ために、補償を組み、毎年見直し、いざという時まで隣で動きます。</p>
       </div>
     </div>

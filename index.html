@@ -73,6 +73,9 @@
   };
 </script>
 <style>
+  /* 改行バランス：見出しは文節単位で均等に折り返し、本文は最終行に1〜2文字だけ残る「泣き別れ」を防ぐ */
+  h1, h2, h3, h4 { text-wrap: balance; word-break: auto-phrase; }
+  p, li, dd, dt, blockquote, figcaption, label { text-wrap: pretty; }
   body { -webkit-font-smoothing: antialiased; }
   .kicker { letter-spacing: 0.35em; }
   .u-underline::after {
@@ -285,13 +288,13 @@
             <span class="absolute bottom-3 text-xs kicker text-slate-300">01</span>
           </div>
           <div class="p-7">
-            <h3 class="font-serif text-lg font-bold text-navy-900">セールストレーニング・マーケティングコンサルティング</h3>
+            <h3 class="font-serif text-lg font-bold text-navy-900"><span class="inline-block">セールストレーニング・</span><span class="inline-block">マーケティング</span><span class="inline-block">コンサルティング</span></h3>
             <p class="mt-3 text-[14px] leading-loose text-slate-600">
               マーケティング戦略の立案からセールストレーニング、教育コンテンツ制作、パフォーマンスコーチングまで。「売る力」を科学的に強化し、成果へと導きます。
             </p>
             <div class="mt-5 flex items-center justify-between gap-4 text-sm font-bold">
-              <a href="services-sales.html" class="text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく見る<span aria-hidden="true"> →</span></a>
-              <a href="#contact" class="text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく聞く<span aria-hidden="true"> →</span></a>
+              <a href="services-sales.html" class="whitespace-nowrap text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく見る<span aria-hidden="true"> →</span></a>
+              <a href="#contact" class="whitespace-nowrap text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく聞く<span aria-hidden="true"> →</span></a>
             </div>
           </div>
         </article>
@@ -303,13 +306,13 @@
             <span class="absolute bottom-3 text-xs kicker text-slate-300">02</span>
           </div>
           <div class="p-7">
-            <h3 class="font-serif text-lg font-bold text-navy-900">保険・リスクコンサルティング</h3>
+            <h3 class="font-serif text-lg font-bold text-navy-900"><span class="inline-block">保険・</span><span class="inline-block">リスク</span><span class="inline-block">コンサルティング</span></h3>
             <p class="mt-3 text-[14px] leading-loose text-slate-600">
               リスクコンサルティングと各種保険提案を通じて、企業と個人のリスクマネジメントを徹底サポート。万が一に備える、確かな安心をご提供します。
             </p>
             <div class="mt-5 flex items-center justify-between gap-4 text-sm font-bold">
-              <a href="services-risk.html" class="text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく見る<span aria-hidden="true"> →</span></a>
-              <a href="#contact" class="text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく聞く<span aria-hidden="true"> →</span></a>
+              <a href="services-risk.html" class="whitespace-nowrap text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく見る<span aria-hidden="true"> →</span></a>
+              <a href="#contact" class="whitespace-nowrap text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく聞く<span aria-hidden="true"> →</span></a>
             </div>
           </div>
         </article>
@@ -321,13 +324,13 @@
             <span class="absolute bottom-3 text-xs kicker text-slate-300">03</span>
           </div>
           <div class="p-7">
-            <h3 class="font-serif text-lg font-bold text-navy-900">健康・美容ライフサポート</h3>
+            <h3 class="font-serif text-lg font-bold text-navy-900"><span class="inline-block">健康・美容</span><span class="inline-block">ライフサポート</span></h3>
             <p class="mt-3 text-[14px] leading-loose text-slate-600">
               ライフコンサルティングを軸に、漢方や酵素など自然由来の力を活かした健康・美容のアドバイスを通じて、心身ともに豊かな毎日をサポート。人生をもっと健やかに、美しく。
             </p>
             <div class="mt-5 flex items-center justify-between gap-4 text-sm font-bold">
-              <a href="services-life.html" class="text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく見る<span aria-hidden="true"> →</span></a>
-              <a href="#contact" class="text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく聞く<span aria-hidden="true"> →</span></a>
+              <a href="services-life.html" class="whitespace-nowrap text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく見る<span aria-hidden="true"> →</span></a>
+              <a href="#contact" class="whitespace-nowrap text-navy-900 underline decoration-gold decoration-2 underline-offset-4 hover:text-gold">詳しく聞く<span aria-hidden="true"> →</span></a>
             </div>
           </div>
         </article>
@@ -355,7 +358,7 @@
               <span class="news-new mr-2 hidden align-[2px] rounded bg-red-600 px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-white">NEW</span><span class="mr-2 inline-block align-[2px] rounded bg-navy-900 px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-white">サービス案内</span><a href="assets/securities-analysis-flyer.jpg" data-lightbox data-alt="法人保険 証券分析・簡易レポートのチラシ（見開き）" target="_blank" rel="noopener" class="font-bold text-navy-900 underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">【12月募集・<span class="text-red-600">毎月5社限定</span>／先着順】法人保険 証券分析・簡易レポート（無料）、12月分の募集が始まりました（法人・個人事業主向け）</a>
             </p>
             <p class="mt-2 text-[14px] leading-relaxed text-slate-600">
-              その法人保険、本当に&quot;会社を守れている&quot;と言い切れますか？「加入したまま、内容を見直していない」「知り合いに任せきりで、内容を把握していない」「会社の財産状況や経営環境が変わっている」——一つでも当てはまる法人・個人事業主さまへ。ご加入中の証券を分析し、<strong class="text-navy-900">必要な補償が揃っているか、重複や不要な補償がないか</strong>を確認した簡易レポートを<strong class="text-navy-900">無料</strong>でご提供します。保険の切り替えを前提としないご相談もOKです（訪問は20分程度）。<strong class="rounded bg-red-50 px-1 text-red-600">毎月5社限定（先着順）</strong>で実施しており、<strong class="text-navy-900">12月募集</strong>が始まりました。
+              その法人保険、本当に&quot;会社を守れている&quot;と言い切れますか？「加入したまま、内容を見直していない」「知り合いに任せきりで、内容を把握していない」「会社の財産状況や経営環境が変わっている」——一つでも当てはまる法人・個人事業主さまへ。ご加入中の証券を分析し、<strong class="text-navy-900">必要な補償が揃っているか、重複や不要な補償がないか</strong>を確認した簡易レポートを<strong class="text-navy-900">無料</strong>でご提供します。保険の切り替えを前提としないご相談もOKです（訪問は20分程度）。<strong class="rounded bg-red-50 px-1 text-red-600">毎月5社限定（先着順）</strong>で実施しており、<strong class="text-navy-900">12月募集</strong>が<span class="inline-block">始まりました。</span>
             </p>
             <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5">
               <a href="assets/securities-analysis-flyer.jpg" data-lightbox data-alt="法人保険 証券分析・簡易レポートのチラシ（見開き）" target="_blank" rel="noopener"
@@ -388,7 +391,7 @@
             <p class="text-sm font-bold text-navy-900 tracking-wide">2026.08</p>
           </div>
           <p class="text-[15px] text-slate-700 leading-relaxed">
-            <span class="news-new mr-2 hidden align-[2px] rounded bg-red-600 px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-white">NEW</span>ウェブサイトをリニューアルいたしました。今後ともよろしくお願いいたします。
+            <span class="news-new mr-2 hidden align-[2px] rounded bg-red-600 px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-white">NEW</span><span class="inline-block">ウェブサイトを</span><span class="inline-block">リニューアルいたしました。</span><span class="inline-block">今後ともよろしくお願いいたします。</span>
           </p>
         </li>
         <li class="flex flex-col sm:flex-row gap-1 sm:gap-8 px-6 py-5" data-date="2026-08-01">
@@ -521,7 +524,7 @@
       <h2 class="mt-4 font-serif font-bold text-3xl md:text-4xl text-navy-900 u-underline">企業理念</h2>
 
       <p class="mt-12 font-serif font-bold text-2xl md:text-[28px] leading-[1.9] text-navy-900">
-        「攻め」と「守り」で、<br />ビジネスと人生を力強く支える。
+        「攻め」と「守り」で、<br /><span class="inline-block">ビジネスと人生を</span><span class="inline-block">力強く支える。</span>
       </p>
       <p class="mt-8 text-slate-600 leading-loose"><span class="sm:block">私たちフジノミヤパートナーズは、事業の成長を後押しする「攻め」の戦略と、</span><span class="sm:block">もしもに備える「守り」のリスクマネジメントを掛け合わせ、Sales・Risk・Life の3つの領域から、</span><span class="sm:block">お客様の「働く」と「暮らす」に寄り添い続けます。</span></p>
     </div>
@@ -557,9 +560,9 @@
             <dt class="bg-slate-50 px-6 py-4 font-bold text-slate-600">事業内容</dt>
             <dd class="px-6 py-4 text-slate-800 leading-relaxed">
               <ul class="space-y-1">
-                <li>Sales&nbsp;Partners（セールストレーニング・マーケティングコンサルティング）</li>
-                <li>Risk&nbsp;Partners（保険・リスクコンサルティング）</li>
-                <li>Life&nbsp;Partners（健康・美容ライフサポート）</li>
+                <li>Sales&nbsp;Partners<span class="inline-block">（セールストレーニング・</span><span class="inline-block">マーケティングコンサルティング）</span></li>
+                <li>Risk&nbsp;Partners<span class="inline-block">（保険・リスクコンサルティング）</span></li>
+                <li>Life&nbsp;Partners<span class="inline-block">（健康・美容ライフサポート）</span></li>
               </ul>
             </dd>
           </div>

@@ -37,6 +37,9 @@
   };
 </script>
 <style>
+  /* 改行バランス：見出しは文節単位で均等に折り返し、本文は最終行に1〜2文字だけ残る「泣き別れ」を防ぐ */
+  h1, h2, h3, h4 { text-wrap: balance; word-break: auto-phrase; }
+  p, li, dd, dt, blockquote, figcaption, label { text-wrap: pretty; }
   body { -webkit-font-smoothing: antialiased; }
   .kicker { letter-spacing: 0.35em; }
   .u-underline::after {
@@ -188,7 +191,7 @@
           配信を申し込む
         </button>
 
-        <p class="text-xs text-slate-400">ご登録いただいたメールアドレスは、「Partners通信」の配信および関連するご連絡の目的にのみ利用します。</p>
+        <p class="text-xs text-slate-400">ご登録いただいたメールアドレスは、「Partners通信」の配信および関連するご連絡の<span class="inline-block">目的にのみ利用します。</span></p>
         <p id="subscribeStatus" role="status" aria-live="polite" class="text-sm font-bold"></p>
       </form>
     </div>
