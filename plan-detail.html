@@ -162,7 +162,7 @@
       <div class="mt-8 rounded-xl border border-white/10 bg-white/[0.03] p-5 text-xs leading-relaxed text-slate-300 md:p-6">
         <p class="text-[11px] font-bold kicker text-gold">お支払い方法について</p>
         <p class="mt-2">
-          各プランのお申し込みは、<strong class="text-white">クレジットカード（Stripe）</strong>のほか、<strong class="text-white">銀行振込</strong>にも対応しております。下記の申込フォームで「銀行振込」をお選びいただくと、送信後の画面と確認メールにお振込先・お振込期限をご案内します。
+          各プランのお申し込みは、<strong class="text-white">クレジットカード</strong>のほか、<strong class="text-white">銀行振込</strong>にも対応しております。下記の申込フォームで「銀行振込」をお選びいただくと、送信後の画面と確認メールにお振込先・お振込期限をご案内します。
         </p>
       </div>
 
@@ -224,7 +224,7 @@
                 <div class="mt-2 flex flex-col gap-2 sm:flex-row sm:gap-5">
                   <label class="flex items-center gap-2 text-sm text-slate-200">
                     <input type="radio" name="payment" value="クレジットカード" checked required class="h-4 w-4 text-gold focus:ring-gold/40" />
-                    クレジットカード（Stripe）
+                    クレジットカード
                   </label>
                   <label class="flex items-center gap-2 text-sm text-slate-200">
                     <input type="radio" name="payment" value="銀行振込" required class="h-4 w-4 text-gold focus:ring-gold/40" />
@@ -239,7 +239,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-white/[0.04] p-5 text-sm leading-relaxed text-slate-100"></div>
-            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済はStripeの決済ページでお手続きいただきます。</p>
+            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。</p>
           </div>
         </article>
 
@@ -299,7 +299,7 @@
                 <div class="mt-2 flex flex-col gap-2 sm:flex-row sm:gap-5">
                   <label class="flex items-center gap-2 text-sm text-slate-100">
                     <input type="radio" name="payment" value="クレジットカード" checked required class="h-4 w-4 text-gold focus:ring-gold/40" />
-                    クレジットカード（Stripe）
+                    クレジットカード
                   </label>
                   <label class="flex items-center gap-2 text-sm text-slate-100">
                     <input type="radio" name="payment" value="銀行振込" required class="h-4 w-4 text-gold focus:ring-gold/40" />
@@ -314,7 +314,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-white/[0.04] p-5 text-sm leading-relaxed text-slate-100"></div>
-            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済はStripeの決済ページでお手続きいただきます。</p>
+            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。</p>
           </div>
         </article>
 
@@ -379,7 +379,7 @@
                 <div class="mt-2 flex flex-col gap-2 sm:flex-row sm:gap-5">
                   <label class="flex items-center gap-2 text-sm text-slate-200">
                     <input type="radio" name="payment" value="クレジットカード" checked required class="h-4 w-4 text-gold focus:ring-gold/40" />
-                    クレジットカード（Stripe）
+                    クレジットカード
                   </label>
                   <label class="flex items-center gap-2 text-sm text-slate-200">
                     <input type="radio" name="payment" value="銀行振込" required class="h-4 w-4 text-gold focus:ring-gold/40" />
@@ -394,7 +394,7 @@
               <p class="apply-status text-xs font-bold" role="status" aria-live="polite"></p>
             </form>
             <div class="apply-result hidden rounded-xl border border-gold/40 bg-white/[0.04] p-5 text-sm leading-relaxed text-slate-100"></div>
-            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済はStripeの決済ページでお手続きいただきます。受講の開始は次回募集からです。</p>
+            <p class="mt-2 text-xs text-slate-400">※お申し込み内容の確認メールをお送りします。クレジットカード決済は専用の決済ページでお手続きいただきます。受講の開始は次回募集からです。</p>
           </div>
         </article>
       </div>
@@ -571,11 +571,11 @@
                 '&prefilled_email=' + encodeURIComponent(email);
               result.innerHTML =
                 '<p class="font-bold text-white">お申込みを受け付けました（申込ID：' + escapeHtml(data.id) + '）</p>' +
-                '<p class="mt-3 text-slate-300">このあと、Stripeの決済ページへ移動します。移動しない場合は下のボタンを押してください。</p>' +
+                '<p class="mt-3 text-slate-300">このあと、クレジットカードの決済ページへ移動します。移動しない場合は下のボタンを押してください。</p>' +
                 (note ? '<p class="mt-2 text-slate-300">' + escapeHtml(note) + '</p>' : '') +
                 '<a href="' + encodeURI(redirectUrl) + '" target="_blank" rel="noopener" ' +
                 'class="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-gold-bright px-7 py-3.5 text-sm font-bold text-navy-950 transition hover:brightness-105">' +
-                'Stripe決済ページへ進む<span aria-hidden="true">→</span></a>';
+                '決済ページへ進む<span aria-hidden="true">→</span></a>';
               setTimeout(function () { window.open(redirectUrl, '_blank'); }, 1200);
             }
           })
